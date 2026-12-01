@@ -253,6 +253,12 @@ def risincronizza(posts, rows, applica):
         title, rest, excerpt = titolo_e_corpo(body)
         if full(" ".join(rest)) != full(" ".join(p["testo"])) or full(title) != full(p["titolo"]):
             cambiati.append(p["titolo"])
+            if not applica:   # nella prova mostra cosa cambierebbe, paragrafo per paragrafo
+                import difflib
+                prima, dopo = [p["titolo"]] + p["testo"], [title] + rest
+                for riga in difflib.unified_diff(prima, dopo, lineterm="", n=0):
+                    if riga[:1] in "+-" and not riga.startswith(("+++", "---")):
+                        log(f"    {'sito    ' if riga[0] == '-' else 'linkedin'} | {riga[1:][:170]}")
             if applica:
                 posts[i] = dict(p, titolo=title, estratto=excerpt, testo=rest, hashtag=tags[:6] or p["hashtag"])
     log(f"Confronto completo: {len(attuali)} post su LinkedIn, {len(cambiati)} articoli con testo diverso"

@@ -60,7 +60,7 @@ def fetch_shares(token):
         DIAG.setdefault("risposta_post", f"200, elementi: {len(data.get('elements', []))}")
         page = []
         for el in data.get("elements", []):
-            page.extend(el.get("snapshotData", []))
+            page.extend(dict(row, _fonte="copia") for row in el.get("snapshotData", []))
         rows.extend(page)
         nxt = [l for l in data.get("paging", {}).get("links", []) if l.get("rel") == "next"]
         if not page or not nxt:
@@ -229,6 +229,39 @@ def titolo_e_corpo(body):
     return title, rest, excerpt
 
 
+def risincronizza(posts, rows, applica):
+    """Confronto completo con la copia attuale dei post su LinkedIn (non solo gli ultimi 28 giorni).
+
+    Aggiorna i testi modificati su LinkedIn (indirizzo, data e area restano uguali) e segnala gli articoli
+    che su LinkedIn non risultano più: questi NON vengono tolti in automatico, si decide a mano.
+    """
+    attuali = {}
+    for r in rows:
+        pid, raw = post_id(pick(r, "ShareLink", "Share Link", "Link")), pick(r, "ShareCommentary", "Share Commentary", "Commentary", "Text")
+        if pid and raw: attuali[pid] = raw
+    full = lambda t: re.sub(r"\W+", "", t.lower())
+    cambiati, mancanti = [], []
+    for i, p in enumerate(posts):
+        pid = post_id(p["linkedin"])
+        if pid not in attuali:
+            mancanti.append(p); continue
+        body, tags = paragraphs(attuali[pid])
+        body = anonimizza.paragrafi(body)
+        tags = [t for t in tags if not anonimizza.TAG_VIETATI.search(t)]
+        if not body or len(" ".join(body)) < MIN_CHARS:
+            continue
+        title, rest, excerpt = titolo_e_corpo(body)
+        if full(" ".join(rest)) != full(" ".join(p["testo"])) or full(title) != full(p["titolo"]):
+            cambiati.append(p["titolo"])
+            if applica:
+                posts[i] = dict(p, titolo=title, estratto=excerpt, testo=rest, hashtag=tags[:6] or p["hashtag"])
+    log(f"Confronto completo: {len(attuali)} post su LinkedIn, {len(cambiati)} articoli con testo diverso"
+        f"{' (aggiornati)' if applica else ' (solo prova, nessuna modifica)'}, {len(mancanti)} articoli non trovati su LinkedIn.")
+    for t in cambiati[:40]: log("  testo diverso:", t)
+    for p in mancanti[:40]: log("  non trovato su LinkedIn:", p["data"], "·", p["titolo"], "·", p["linkedin"])
+    return cambiati if applica else []
+
+
 def applica_modifiche(posts):
     """Riporta sul sito i post modificati o cancellati su LinkedIn (dal registro attività degli ultimi 28 giorni)."""
     by_id = {post_id(p["linkedin"]): p for p in posts}
@@ -270,12 +303,17 @@ def main():
     rows = fetch_shares(token) + fetch_changelog(token)
     log(f"LinkedIn ha restituito {len(rows)} post.")
     if rows:
-        log("Campi disponibili:", ", ".join(sorted(rows[0].keys())))
+        log("Campi disponibili:", ", ".join(sorted(k for k in rows[0] if not k.startswith("_"))))
 
     dates = sorted(pick(r, "Date", "Created", "Created At")[:10] for r in rows)
-    status = {"post_ricevuti_da_linkedin": len(rows), "campi": sorted(rows[0].keys()) if rows else [],
+    status = {"post_ricevuti_da_linkedin": len(rows), "campi": sorted(k for k in rows[0] if not k.startswith("_")) if rows else [],
               "post_piu_recente_su_linkedin": dates[-1] if dates else None, "articoli_sul_sito": None}
     removed, updated = applica_modifiche(posts)
+    modo = os.environ.get("RISINCRONIZZA", "no")
+    if modo in ("prova", "applica"):
+        snapshot_rows = [r for r in rows if r.get("_fonte") == "copia"]
+        rifatti = risincronizza(posts, snapshot_rows, modo == "applica")
+        updated += [{"data": "", "titolo": t} for t in rifatti]
     added = []
     for r in rows:
         link = pick(r, "ShareLink", "Share Link", "Link")

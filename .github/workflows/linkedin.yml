@@ -11,6 +11,11 @@ on:
         description: "Segnala a Bing tutte le pagine (IndexNow), non solo le nuove"
         type: boolean
         default: false
+      risincronizza:
+        description: "Confronto completo con LinkedIn: prova (solo elenco) o applica (aggiorna i testi)"
+        type: choice
+        options: ["no", "prova", "applica"]
+        default: "no"
   push:
     branches: [main]
     paths:
@@ -40,6 +45,7 @@ jobs:
       - name: Scarica i post nuovi da LinkedIn
         env:
           LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          RISINCRONIZZA: ${{ github.event.inputs.risincronizza || 'no' }}
         run: python scripts/sync_linkedin.py
 
       - name: Rigenera il sito

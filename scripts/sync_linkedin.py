@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Scarica i post da LinkedIn (Member Data Portability API) e aggiunge i nuovi a posts.json.
+"""Scarica i post da LinkedIn (Member Data Portability API): aggiunge i nuovi a posts.json e riporta sul sito
+le modifiche e le cancellazioni fatte su LinkedIn negli ultimi 28 giorni.
 
 Richiede la variabile d'ambiente LINKEDIN_TOKEN (segreto del repository).
 Stampa solo conteggi e titoli: i log di un repository pubblico sono visibili a tutti.
@@ -32,6 +33,8 @@ def log(*a):
 
 
 DIAG = {}
+# modifiche e cancellazioni fatte su LinkedIn, da riportare sul sito: {id numerico: (istante, testo)} e {id: istante}
+CHANGES = {"update": {}, "delete": {}}
 
 
 def fetch_shares(token):
@@ -114,9 +117,21 @@ def fetch_changelog(token):
             res, method = str(ev.get("resourceName", "")), str(ev.get("method", ""))
             kinds[f"{res}:{method}"] = kinds.get(f"{res}:{method}", 0) + 1
             last = max(last, int(ev.get("processedAt") or ev.get("capturedAt") or last))
-            if res.lower() not in POST_RESOURCES or method.upper() != "CREATE":
+            if res.lower() not in POST_RESOURCES:
                 continue
             act = ev.get("activity") or ev.get("processedActivity") or {}
+            when = int(ev.get("processedAt") or ev.get("capturedAt") or 0)
+            pid = post_id(str(act.get("id") or ev.get("resourceId") or ""))
+            if method.upper() == "DELETE":
+                if pid: CHANGES["delete"][pid] = max(when, CHANGES["delete"].get(pid, 0))
+                continue
+            if method.upper() == "UPDATE":
+                text = find_text(act)
+                if pid and text and when >= CHANGES["update"].get(pid, (0, ""))[0]:
+                    CHANGES["update"][pid] = (when, text)
+                continue
+            if method.upper() != "CREATE":
+                continue
             text = find_text(act)
             urn = str(act.get("id") or ev.get("resourceId") or "")
             if urn and not urn.startswith("urn:"):
@@ -201,6 +216,46 @@ def post_id(link):
 EXCLUDED = ROOT / "scripts" / "esclusi.txt"
 
 
+def titolo_e_corpo(body):
+    """Dal testo del post ricava titolo, paragrafi dell'articolo ed estratto."""
+    first = body[0]
+    if len(first) <= 125 and len(body) > 1 and not first.startswith("http"):
+        title, rest = clean_title(first), body[1:]
+    else:
+        if first.startswith("http") and len(body) > 1:
+            body = body[1:]; first = body[0]
+        title = clean_title(short(re.split(r"(?<=[.!?])\s", first)[0], 110)); rest = body
+    excerpt = short(re.sub(r"https?://\S+", "", rest[0].replace("**", "")).strip(), 190)
+    return title, rest, excerpt
+
+
+def applica_modifiche(posts):
+    """Riporta sul sito i post modificati o cancellati su LinkedIn (dal registro attività degli ultimi 28 giorni)."""
+    by_id = {post_id(p["linkedin"]): p for p in posts}
+    removed, updated = [], []
+    for pid, when in CHANGES["delete"].items():
+        p = by_id.get(pid)
+        if p and when >= CHANGES["update"].get(pid, (0, ""))[0]:
+            posts.remove(p); removed.append(p); by_id.pop(pid)
+    for pid, (when, raw) in CHANGES["update"].items():
+        p = by_id.get(pid)
+        if not p:
+            continue
+        body, tags = paragraphs(raw)
+        body = anonimizza.paragrafi(body)
+        tags = [t for t in tags if not anonimizza.TAG_VIETATI.search(t)]
+        if not body or len(" ".join(body)) < MIN_CHARS:
+            continue
+        title, rest, excerpt = titolo_e_corpo(body)
+        new = dict(p, titolo=title, estratto=excerpt, testo=rest, hashtag=tags[:6] or p["hashtag"])
+        if new != p:   # indirizzo, data e area restano quelli di prima: i link già condivisi continuano a funzionare
+            posts[posts.index(p)] = new; updated.append(new)
+    if removed:   # un post cancellato non deve tornare con le copie in ritardo di LinkedIn
+        old = EXCLUDED.read_text() if EXCLUDED.exists() else ""
+        EXCLUDED.write_text(old.rstrip("\n") + ("\n" if old.strip() else "") + "\n".join(p["linkedin"] for p in removed) + "\n")
+    return removed, updated
+
+
 def main():
     token = os.environ.get("LINKEDIN_TOKEN", "").strip()
     if not token:
@@ -220,6 +275,7 @@ def main():
     dates = sorted(pick(r, "Date", "Created", "Created At")[:10] for r in rows)
     status = {"post_ricevuti_da_linkedin": len(rows), "campi": sorted(rows[0].keys()) if rows else [],
               "post_piu_recente_su_linkedin": dates[-1] if dates else None, "articoli_sul_sito": None}
+    removed, updated = applica_modifiche(posts)
     added = []
     for r in rows:
         link = pick(r, "ShareLink", "Share Link", "Link")
@@ -234,14 +290,7 @@ def main():
         if (len(text) < MIN_CHARS or post_id(link) in known_links or norm_text(text) in known_text
                 or norm_text(" ".join(body[1:])) in known_text):
             continue
-        first = body[0]
-        if len(first) <= 125 and len(body) > 1 and not first.startswith("http"):
-            title, rest = clean_title(first), body[1:]
-        else:
-            if first.startswith("http") and len(body) > 1:
-                body = body[1:]; first = body[0]
-            title = clean_title(short(re.split(r"(?<=[.!?])\s", first)[0], 110)); rest = body
-        excerpt = short(re.sub(r"https?://\S+", "", rest[0].replace("**", "")).strip(), 190)
+        title, rest, excerpt = titolo_e_corpo(body)
         slug = slugify(title)
         if slug in slugs: slug = f"{slug}-{date.replace('-', '')}"
         slugs.add(slug)
@@ -253,10 +302,16 @@ def main():
         known_links.add(post_id(link)); known_text.add(norm_text(text)); known_text.add(norm_text(" ".join(rest)))
 
     status["articoli_sul_sito"] = len(posts)
+    status["modificati_su_linkedin_e_aggiornati"] = len(updated)
+    status["cancellati_su_linkedin_e_rimossi"] = len(removed)
     status["diagnosi"] = DIAG
     (ROOT / "stato-linkedin.json").write_text(json.dumps(status, ensure_ascii=False, indent=1) + "\n")
-    if not added:
-        log("Nessun post nuovo.")
+    for p in removed:
+        log(f"Rimosso (cancellato su LinkedIn) {p['data']} · {p['titolo']}")
+    for p in updated:
+        log(f"Aggiornato (modificato su LinkedIn) {p['data']} · {p['titolo']}")
+    if not (added or updated or removed):
+        log("Nessun post nuovo, modificato o cancellato.")
         return
     posts.sort(key=lambda p: p["data"], reverse=True)
     json.dump(posts, open(POSTS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

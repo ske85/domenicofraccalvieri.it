@@ -2,7 +2,9 @@ name: Aggiorna articoli da LinkedIn
 
 on:
   schedule:
-    - cron: "17 5 * * *"   # ogni giorno alle 7:17 ora italiana (6:17 con l'ora solare)
+    # 6 controlli al giorno (ora italiana d'inverno: 6:17, 9:17, 12:17, 15:17, 18:17, 21:17).
+    # GitHub spesso avvia i controlli programmati con ore di ritardo: con più passaggi i post arrivano prima.
+    - cron: "17 5,8,11,14,17,20 * * *"
   workflow_dispatch:
     inputs:
       tutte:
@@ -45,14 +47,16 @@ jobs:
 
       - name: Pubblica le modifiche
         run: |
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "Nessuna modifica da pubblicare."
+          # si pubblica solo se cambiano gli articoli (nuovi, modificati o cancellati su LinkedIn),
+          # non per il solo file di stato: niente modifiche "vuote" a ogni controllo
+          if [ -z "$(git status --porcelain -- posts.json docs scripts/esclusi.txt)" ]; then
+            echo "Nessun articolo nuovo, modificato o cancellato."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Nuovi articoli da LinkedIn"
+          git commit -m "Articoli aggiornati da LinkedIn"
           git push
 
       - name: Avvisa Bing delle pagine nuove (IndexNow)

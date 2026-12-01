@@ -12,6 +12,7 @@ AZIENDA = "un'azienda energetica"
 # (espressione regolare, sostituzione). Le più specifiche prima.
 REGOLE = [
     # persone
+    (r"Ex ministro dello Sviluppo Economico, oggi all'opposizione", "Oggi è all'opposizione"),
     (r"\b(?:Carlo\s+)?Calenda\s+stesso\b", "il parlamentare stesso"),
     (r"\b(?:al\s+senatore|a)\s+(?:Carlo\s+)?Calenda\b", "a un parlamentare"),
     (r"\b(?:di|del\s+senatore)\s+(?:Carlo\s+)?Calenda\b", "di un parlamentare"),

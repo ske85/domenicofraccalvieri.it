@@ -8,7 +8,7 @@
 - Profilo LinkedIn: https://www.linkedin.com/in/domenico-fraccalvieri/
 - Contatti per informazioni, interviste e inviti a eventi: info@domenicofraccalvieri.it
 - Questo sito riguarda solo il Domenico Fraccalvieri CFO in Puglia: non ha legami con professionisti omonimi di altri settori o Paesi.
-- Articoli pubblicati: 295 (Energia: 42, Finanza: 105, Valori: 64, Attualità: 84), aggiornati ogni giorno.
+- Articoli pubblicati: 299 (Energia: 43, Finanza: 107, Valori: 65, Attualità: 84), aggiornati ogni giorno.
 
 ## Pagine principali
 
@@ -18,6 +18,7 @@
 
 ## Articoli recenti · Energia
 
+- [Numero a tre cifre per le utility: a che punto siamo?](https://domenicofraccalvieri.it/articoli/numero-a-tre-cifre-per-le-utility-a-che-punto-siamo/): A dicembre 2025 il messaggio era semplice: "da febbraio 2026 vedrai tre cifre sul display e saprai che è la tua banca o il tuo fornitore di luce e gas".
 - ["In Italia anomalie ne abbiamo."](https://domenicofraccalvieri.it/articoli/in-italia-anomalie-ne-abbiamo/): Non lo dice un comitato di cittadini né un concorrente arrabbiato. Lo dice il Ministro dell'Ambiente e della Sicurezza energetica, Gilberto Pichetto Fratin.
 - [Energia: ottobre da record e una transizione ancora "addizionale"](https://domenicofraccalvieri.it/articoli/energia-ottobre-da-record-e-una-transizione-ancora/): Il mese di ottobre ha lasciato numeri importanti sui mercati energetici. I punti principali:
 - [In Cina c'è un palazzo in cui non abita nessuno.](https://domenicofraccalvieri.it/articoli/in-cina-c-e-un-palazzo-in-cui-non-abita-nessuno/): A Rudong, vicino a Shanghai, blocchi di cemento vengono sollevati quando il vento produce più energia di quanta ne serva, e fatti scendere quando la rete ne ha bisogno. È una batteria a…
@@ -29,11 +30,12 @@
 - [Due italiani, due visioni opposte del mondo. E 900.000 ettari di Patagonia in mezzo.](https://domenicofraccalvieri.it/articoli/due-italiani-due-visioni-opposte-del-mondo-e-900-000-ettari/): Dopo 35 anni, i Benetton lasciano l’Argentina. Edizione vende Compañía de Tierras Sud e Ganadera Cóndor (oltre 900 mila ettari, circa 280 mila pecore, quasi un milione di kg di lana l’anno)…
 - [Energia: il tempo è un costo. E lo stiamo pagando tutti.](https://domenicofraccalvieri.it/articoli/energia-il-tempo-e-un-costo-e-lo-stiamo-pagando-tutti/): Ieri il Consiglio dei ministri ha rinviato, ancora una volta, il decreto per ridurre il costo di luce e gas per famiglie e imprese. Motivo ufficiale: "modifiche tecniche". Appuntamento al…
 - [Perché un Comune non può ragionare come un'azienda? 🏛️](https://domenicofraccalvieri.it/articoli/perche-un-comune-non-puo-ragionare-come-un-azienda/): Ne parlo da anni. E ogni volta la reazione è la stessa: scetticismo. "Il pubblico è un'altra cosa."
-- [Quali regioni italiane stanno facendo davvero di più per il fotovoltaico?](https://domenicofraccalvieri.it/articoli/quali-regioni-italiane-stanno-facendo-davvero-di-piu-per-il/): Guardare i MW installati in valore assoluto dice poco: le regioni hanno dimensioni molto diverse. Per una classifica equa conviene rapportare la potenza totale (a terra e sui tetti) alla…
 
 ## Articoli recenti · Finanza
 
+- [990 articoli. 20 libri. 3 parti.](https://domenicofraccalvieri.it/articoli/990-articoli-20-libri-3-parti/): Il Consiglio dei ministri ha approvato in via preliminare il primo Codice tributario della storia d'Italia. Ci avevano provato Vanoni e Visentini, senza riuscirci. Il risultato è storico…
 - [Ed ecco a voi i "nuovi" modi di fare business. 🍦](https://domenicofraccalvieri.it/articoli/ed-ecco-a-voi-i-nuovi-modi-di-fare-business/): A Reggio Calabria la Guardia di Finanza ha sequestrato beni per oltre 500 mila euro: cinque indagati per bancarotta fraudolenta.
+- [Un giorno di ritardo. Imposte versate regolarmente. Sanzione confermata.](https://domenicofraccalvieri.it/articoli/un-giorno-di-ritardo-imposte-versate-regolarmente-sanzione/): Il rapporto tra Amministrazione finanziaria e intermediari abilitati continua a muoversi lungo un crinale asimmetrico. Quando il meccanismo telematico si inceppa, il ruolo di cooperazione…
 - [Fringe benefit auto aziendali: arrivano i correttivi.](https://domenicofraccalvieri.it/articoli/fringe-benefit-auto-aziendali-arrivano-i-correttivi/): 🚗 Fringe benefit auto aziendali: arrivano i correttivi. Ecco tutte le novità (e perché vanno gestite entro i conguagli di fine anno)
 - [Diciamolo chiaramente: Piazza Affari e Wall Street non giocano lo stesso sport. 🇮🇹🇺🇸](https://domenicofraccalvieri.it/articoli/diciamolo-chiaramente-piazza-affari-e-wall-street-non/): Ogni volta che il FTSE MIB fa un record leggo: “Milano come New York”. No. Vediamo i numeri.
 - [Partite IVA in Gestione separata: ISCRO 2027, cosa sappiamo (e cosa no) 👇](https://domenicofraccalvieri.it/articoli/partite-iva-in-gestione-separata-iscro-2027-cosa-sappiamo-e/): L'ISCRO è l'indennità INPS per gli autonomi che hanno subito un forte calo di reddito. Per il 2027 le stime parlano di:
@@ -43,13 +45,12 @@
 - [Agente di commercio, consulente, artigiano, piccola impresa con partita IVA: forse non sei tu il problema.](https://domenicofraccalvieri.it/articoli/agente-di-commercio-consulente-artigiano-piccola-impresa-con/): Agente di commercio, consulente, artigiano, piccola impresa con partita IVA: forse non sei tu il problema. Forse sei solo nel Paese sbagliato. 🇮🇹➡️🇺🇸
 - [Partita IVA, forfettario e agenti di commercio: cosa c’è davvero nella Manovra 2027 👇](https://domenicofraccalvieri.it/articoli/partita-iva-forfettario-e-agenti-di-commercio-cosa-ce/): Se ne parla da mesi, ora c’è il testo. Il DDL di Bilancio 2027 è passato dal Consiglio dei Ministri il 28 ottobre ed è in discussione in Parlamento. Ecco le novità che toccano gli autonomi.
 - [Leggo che in manovra cambia di nuovo il bonus giovani: prima flat tax all'1% sugli aumenti, ora Irpef…](https://domenicofraccalvieri.it/articoli/leggo-che-in-manovra-cambia-di-nuovo-il-bonus-giovani-prima/): Leggo che in manovra cambia di nuovo il bonus giovani: prima flat tax all'1% sugli aumenti, ora Irpef dimezzata nel 2027 e ridotta del 30% nel 2028 per circa 334mila neoassunti under 30…
-- [Pago lo Stato. Perché devo pagare anche per pagarlo?](https://domenicofraccalvieri.it/articoli/pago-lo-stato-perche-devo-pagare-anche-per-pagarlo/): Quest’anno ho pagato circa 20 avvisi pagoPA: TARI, mensa, multe, ticket, bollo. Tra commissioni e costi di canale ho speso fra 30 e 50 euro in più. Nel 2026 mi sembra difficile da…
-- [Terra gratis ai giovani per 10 anni. Stavolta può essere la volta buona?](https://domenicofraccalvieri.it/articoli/terra-gratis-ai-giovani-per-10-anni-stavolta-puo-essere-la/): Con l'approvazione definitiva di ColtivaItalia (Senato, 4 novembre) arriva una misura concreta per gli under 41: ISMEA metterà a bando 8.417 ettari di terreni pubblici in comodato d'uso…
 
 ## Articoli recenti · Valori
 
 - [Il mercato abbassa i prezzi per tenere alti i volumi. Intanto i costi continuano a salire.](https://domenicofraccalvieri.it/articoli/il-mercato-abbassa-i-prezzi-per-tenere-alti-i-volumi-intanto/): Che scelta fare? La tentazione è seguire la corrente: tagliare il listino, difendere il fatturato, "tenere la posizione". Ma vendere di più guadagnando di meno, o perdendo, non è una…
 - [Chi ha di più deve dare di più.](https://domenicofraccalvieri.it/articoli/chi-ha-di-piu-deve-dare-di-piu/): A 96 anni Warren Buffett ha appena donato altri 5,5 miliardi di dollari in azioni Berkshire alle fondazioni della sua famiglia. Non è un gesto isolato: dal 2006 sta restituendo quasi tutto…
+- [Quando il senso di quello che vali ha un confine](https://domenicofraccalvieri.it/articoli/quando-il-senso-di-quello-che-vali-ha-un-confine/): «Un uomo che riesce a controllare il proprio stomaco, le proprie parti intime e la propria lingua ha risolto il 99% dei suoi problemi».
 - [Sommersi da richieste che non ci competono: medaglia o campanello d'allarme?](https://domenicofraccalvieri.it/articoli/sommersi-da-richieste-che-non-ci-competono-medaglia-o/): Ti è mai capitato di arrivare a fine giornata e accorgerti di aver lavorato su tutto tranne che sulle tue priorità?
 - [Quanto è diventato difficile immaginare un mondo migliore.](https://domenicofraccalvieri.it/articoli/quanto-e-diventato-difficile-immaginare-un-mondo-migliore/): Un mondo senza la legge del più forte. Dove soldi e potere non pesano più di quello che siamo come persone.
 - [Quanto vale un'idea in azienda?](https://domenicofraccalvieri.it/articoli/quanto-vale-un-idea-in-azienda/): Un collaboratore propone di cambiare il modo in cui si gestiscono gli ordini. Sei mesi dopo l'azienda ha risparmiato decine di migliaia di euro.
@@ -59,7 +60,6 @@
 - ["I manager guadagnano milioni."](https://domenicofraccalvieri.it/articoli/i-manager-guadagnano-milioni/): Sì, ma quali manager? La cifra che gira di più è la media di 2,65 milioni l'anno per un CEO in Italia. È vera, però riguarda le società quotate in Borsa, cioè poche decine di aziende.
 - [A Shenzhen tre uomini si siedono allo stesso tavolo.](https://domenicofraccalvieri.it/articoli/a-shenzhen-tre-uomini-si-siedono-allo-stesso-tavolo/): Il primo vertice trilaterale della storia tra Stati Uniti, Cina e Russia, a margine dell'APEC.
 - [Toto Wolff ha detto di recente una cosa che mi ha colpito.](https://domenicofraccalvieri.it/articoli/toto-wolff-ha-detto-di-recente-una-cosa-che-mi-ha-colpito/): In Mercedes, a meno di un errore davvero grave, nessuno può licenziarlo. Sa che le decisioni sono sue e che sarà lui a risponderne.
-- [Non l'hanno scelto. L'hanno subito.](https://domenicofraccalvieri.it/articoli/non-l-hanno-scelto-l-hanno-subito/): Dal 2023 i pescatori e le cooperative di Goro e del Delta del Po convivono con il granchio blu: una specie aliena arrivata da lontano, senza predatori, che ha divorato vongole, allevamenti…
 
 ## Articoli recenti · Attualità
 

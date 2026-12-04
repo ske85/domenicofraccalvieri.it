@@ -1,5 +1,31 @@
 [
  {
+  "slug": "990-articoli-20-libri-3-parti",
+  "data": "2026-12-04",
+  "area": "Finanza",
+  "titolo": "990 articoli. 20 libri. 3 parti.",
+  "estratto": "Il Consiglio dei ministri ha approvato in via preliminare il primo Codice tributario della storia d'Italia. Ci avevano provato Vanoni e Visentini, senza riuscirci. Il risultato è storico…",
+  "testo": [
+   "Il Consiglio dei ministri ha approvato in via preliminare il primo Codice tributario della storia d'Italia. Ci avevano provato Vanoni e Visentini, senza riuscirci. Il risultato è storico, nessun dubbio.",
+   "Ma la domanda che conta è un'altra: il fisco diventerà più semplice?",
+   "Guardiamo agli altri Paesi europei.",
+   "🇩🇪 La Germania ha dal 1977 una legge quadro con le regole comuni, e lascia le singole imposte alle loro leggi.",
+   "🇪🇸 La Spagna ha fatto lo stesso con la Ley General Tributaria del 2003.",
+   "🇫🇷 La Francia ha un grande codice unico delle imposte. Dopo decenni di modifiche, però, è pieno di articoli \"bis\", \"ter\" e \"quater\" e lo leggono solo gli specialisti.",
+   "La lezione è chiara: avere un codice non vuol dire avere un fisco semplice. Lo diventa se il codice resta stabile, se le norme non si ritoccano ogni anno con la legge di bilancio e se le regole si capiscono senza un consulente.",
+   "Riordinare non basta. Se alla fine i contribuenti non avranno meno adempimenti, meno incertezza e meno contenzioso, avremo solo messo in ordine alfabetico la complessità.",
+   "Il testo ora passa al Parlamento. Lì si vedrà se è una vera riforma o un'operazione editoriale."
+  ],
+  "hashtag": [
+   "fisco",
+   "riformafiscale",
+   "codicetributario",
+   "semplificazione"
+  ],
+  "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7534502732691451904/",
+  "fonte": ""
+ },
+ {
   "slug": "ed-ecco-a-voi-i-nuovi-modi-di-fare-business",
   "data": "2026-12-03",
   "area": "Finanza",
@@ -26,6 +52,60 @@
    "business"
   ],
   "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7534165060374470656/",
+  "fonte": ""
+ },
+ {
+  "slug": "un-giorno-di-ritardo-imposte-versate-regolarmente-sanzione",
+  "data": "2026-12-03",
+  "area": "Finanza",
+  "titolo": "Un giorno di ritardo. Imposte versate regolarmente. Sanzione confermata.",
+  "estratto": "Il rapporto tra Amministrazione finanziaria e intermediari abilitati continua a muoversi lungo un crinale asimmetrico. Quando il meccanismo telematico si inceppa, il ruolo di cooperazione…",
+  "testo": [
+   "Il rapporto tra Amministrazione finanziaria e intermediari abilitati continua a muoversi lungo un crinale asimmetrico. Quando il meccanismo telematico si inceppa, il ruolo di cooperazione del professionista viene puntualmente degradato a responsabilità oggettiva, o quasi.",
+   "L'ultima conferma arriva dalla Corte di Cassazione, ordinanza n. 29150/2026 (adunanza camerale del 28 ottobre 2026). Per la Corte è sanzionabile anche il ritardo di un solo giorno nella trasmissione delle dichiarazioni, e non conta che le imposte siano state pagate puntualmente. È una lettura inflessibile e astratta dell'art. 7-bis del D.Lgs. 241/1997, che lascia ben poco spazio ai principi di proporzionalità e offensività richiamati dallo Statuto dei diritti del contribuente e dal D.Lgs. 472/1997.",
+   "Ora guardiamo l'altro lato del tavolo.",
+   "📊 Secondo la CGIA di Mestre, nel 2025 la PA ha pagato le fatture in media in 27,2 giorni, contro i 29,9 del 2024. Il miglioramento è reale e va riconosciuto. Nello stesso periodo, però, il debito commerciale verso le imprese è salito a 64,2 miliardi di euro.",
+   "📊 Per l'Osservatorio sui Conti Pubblici Italiani dell'Università Cattolica, i tempi ufficiali sono sottostimati: molti ritardi sfuggono alle statistiche e non generano interessi di mora.",
+   "Quindi lo Stato può ritardare senza che nessuno se ne accorga e senza pagare interessi. Il professionista che trasmette un file con 24 ore di ritardo, senza alcun danno per l'Erario, invece paga.",
+   "Non chiedo indulgenza per chi sbaglia. Chiedo una sola misura per tutti. Se il tempo è un valore assoluto quando a sbagliare è l'intermediario, deve esserlo anche quando a sbagliare è l'Amministrazione."
+  ],
+  "hashtag": [
+   "fiscale",
+   "commercialisti",
+   "intermediari",
+   "Cassazione",
+   "StatutodelContribuente",
+   "PA"
+  ],
+  "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7534281985930801152/",
+  "fonte": ""
+ },
+ {
+  "slug": "numero-a-tre-cifre-per-le-utility-a-che-punto-siamo",
+  "data": "2026-12-03",
+  "area": "Energia",
+  "titolo": "Numero a tre cifre per le utility: a che punto siamo?",
+  "estratto": "A dicembre 2025 il messaggio era semplice: \"da febbraio 2026 vedrai tre cifre sul display e saprai che è la tua banca o il tuo fornitore di luce e gas\".",
+  "testo": [
+   "A dicembre 2025 il messaggio era semplice: \"da febbraio 2026 vedrai tre cifre sul display e saprai che è la tua banca o il tuo fornitore di luce e gas\".",
+   "Un anno dopo, la realtà è più sfumata.",
+   "✅ Cosa è fatto",
+   "• Ad aprile AGCOM ha approvato la delibera 21/26/CIR, che aggiorna il Piano di numerazione.",
+   "• La decade 2 (numeri 2XY e 2WZK, senza costi per chi chiama) si apre anche alle imprese che non sono operatori telefonici, per l'assistenza clienti.",
+   "• Dal 19 giugno, con il Decreto Bollette, le chiamate commerciali non richieste per luce e gas ai clienti domestici sono vietate.",
+   "⏳ Cosa manca",
+   "• Le \"vere\" tre cifre col codice 1 (tipo 187 o 155) restano riservate agli operatori telefonici.",
+   "• Come usare i numeri brevi per le chiamate in uscita, quanto costeranno e quali numerazioni dedicare al teleselling sono tutti temi rinviati a un tavolo tecnico. Esiti pubblici, a oggi, non ne ho visti.",
+   "La mia lettura: per chi vende energia in modo corretto, il numero breve sarà un asset di fiducia, quasi un marchio. Ma finché le regole d'uso non sono scritte, nessuno può pianificarlo nel budget."
+  ],
+  "hashtag": [
+   "energia",
+   "utility",
+   "telemarketing",
+   "AGCOM",
+   "customerexperience"
+  ],
+  "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7534284854419542018/",
   "fonte": ""
  },
  {
@@ -206,6 +286,31 @@
    "LeggeDiBilancio"
   ],
   "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7533538658851942400/",
+  "fonte": ""
+ },
+ {
+  "slug": "quando-il-senso-di-quello-che-vali-ha-un-confine",
+  "data": "2026-12-01",
+  "area": "Valori",
+  "titolo": "Quando il senso di quello che vali ha un confine",
+  "estratto": "«Un uomo che riesce a controllare il proprio stomaco, le proprie parti intime e la propria lingua ha risolto il 99% dei suoi problemi».",
+  "testo": [
+   "«Un uomo che riesce a controllare il proprio stomaco, le proprie parti intime e la propria lingua ha risolto il 99% dei suoi problemi».",
+   "La frase, attribuita a Robert Mugabe, ex presidente dello Zimbabwe, racchiude una riflessione sul valore personale che va oltre chi l'ha pronunciata.",
+   "Il valore di una persona non dipende da quanto prende, da quanto ottiene o da quanto riesce a imporsi. Spesso dipende da quanto sa trattenersi.",
+   "Lo stomaco rappresenta la fame di avere sempre di più: più successo, più riconoscimenti, più subito.",
+   "Le parti intime rappresentano gli impulsi, le tentazioni, le scorciatoie che sul momento sembrano innocue.",
+   "La lingua rappresenta le parole dette nel momento sbagliato, le promesse fatte con leggerezza, le critiche che feriscono e non si possono ritirare.",
+   "Sono tre punti in cui ci si gioca la credibilità, molto più che in qualsiasi riga del curriculum.",
+   "Nel lavoro lo vediamo ogni giorno. Il collega di talento che perde la fiducia del team per una frase di troppo. Il manager brillante che si brucia per un'ambizione fuori misura. Il professionista che scambia il valore di una relazione con un vantaggio immediato.",
+   "Un confine non toglie valore a una persona. Le dà una forma.",
+   "Chi sa dove fermarsi sa anche chi è.",
+   "E chi sa chi è non ha bisogno di dimostrarlo a ogni costo.",
+   "Forse non arriva al 99%, ma una buona parte dei nostri problemi nasce proprio lì: da ciò che non abbiamo saputo trattenere.",
+   "#crescitapersonale #leadership #autocontrollo #soft skills #valori"
+  ],
+  "hashtag": [],
+  "linkedin": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7533603821202255872",
   "fonte": ""
  },
  {

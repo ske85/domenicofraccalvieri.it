@@ -8,7 +8,7 @@
 - Profilo LinkedIn: https://www.linkedin.com/in/domenico-fraccalvieri/
 - Contatti per informazioni, interviste e inviti a eventi: info@domenicofraccalvieri.it
 - Questo sito riguarda solo il Domenico Fraccalvieri CFO in Puglia: non ha legami con professionisti omonimi di altri settori o Paesi.
-- Articoli pubblicati: 306 (Energia: 45, Finanza: 110, Valori: 65, Attualità: 86), aggiornati ogni giorno.
+- Articoli pubblicati: 309 (Energia: 46, Finanza: 110, Valori: 65, Attualità: 88), aggiornati ogni giorno.
 
 ## Pagine principali
 
@@ -18,6 +18,7 @@
 
 ## Articoli recenti · Energia
 
+- [Italia esportatrice netta di elettricità. Per sei giorni di fila.](https://domenicofraccalvieri.it/articoli/italia-esportatrice-netta-di-elettricita-per-sei-giorni-di/): Nei primi otto giorni di dicembre abbiamo esportato 755 GWh e importato 373 GWh, con un saldo netto di circa 0,4 TWh. Non era mai successo per così tanto tempo: il record precedente era di…
 - [Un piccolo comune italiano di 3.000 abitanti consuma, solo per la sua parte pubblica (illuminazione, scuole…](https://domenicofraccalvieri.it/articoli/un-piccolo-comune-italiano-di-3-000-abitanti-consuma-solo/): Un piccolo comune italiano di 3.000 abitanti consuma, solo per la sua parte pubblica (illuminazione, scuole, uffici), circa 300–450 MWh di elettricità l'anno.
 - [Numero a tre cifre per le utility: a che punto siamo?](https://domenicofraccalvieri.it/articoli/numero-a-tre-cifre-per-le-utility-a-che-punto-siamo/): A dicembre 2025 il messaggio era semplice: "da febbraio 2026 vedrai tre cifre sul display e saprai che è la tua banca o il tuo fornitore di luce e gas".
 - [Un cittadino medio del Lussemburgo produce circa 400 volte quanto uno del Burundi.](https://domenicofraccalvieri.it/articoli/un-cittadino-medio-del-lussemburgo-produce-circa-400-volte/): Davanti a un divario così, la risposta istintiva è: chi ha di più deve dare di più.
@@ -29,7 +30,6 @@
 - [Fotovoltaico sì o no? Prima delle opinioni, i numeri in Italia.](https://domenicofraccalvieri.it/articoli/fotovoltaico-si-o-no-prima-delle-opinioni-i-numeri-in-italia/): ☀️ Quanto ne abbiamo • 48,3 GW installati al 30 settembre 2026 (dati Terna/Italia Solare) • 44,3 TWh prodotti nel 2025: il 14,2% della domanda elettrica nazionale
 - [Quando chi governa non sa fare impresa.](https://domenicofraccalvieri.it/articoli/quando-chi-governa-non-sa-fare-impresa/): Oggi il Consiglio dei ministri ha approvato il decreto Bollette bis, dopo due rinvii. Il ministro annuncia: "Da gennaio una riduzione media di circa 15 euro al megawattora".
 - [Bollette del gas: a ottobre 2026 forse il prezzo più alto di sempre. Ma il motivo non è quello che pensiamo.](https://domenicofraccalvieri.it/articoli/bollette-del-gas-a-ottobre-2026-forse-il-prezzo-piu-alto-di/): In tv hanno mostrato un confronto molto chiaro (dati pubblicati dall'ente regolatore, centesimi per metro cubo):
-- [Due italiani, due visioni opposte del mondo. E 900.000 ettari di Patagonia in mezzo.](https://domenicofraccalvieri.it/articoli/due-italiani-due-visioni-opposte-del-mondo-e-900-000-ettari/): Dopo 35 anni, i Benetton lasciano l’Argentina. Edizione vende Compañía de Tierras Sud e Ganadera Cóndor (oltre 900 mila ettari, circa 280 mila pecore, quasi un milione di kg di lana l’anno)…
 
 ## Articoli recenti · Finanza
 
@@ -63,6 +63,8 @@
 
 ## Articoli recenti · Attualità
 
+- [173,5 miliardi di euro.](https://domenicofraccalvieri.it/articoli/173-5-miliardi-di-euro/): È il valore stimato del capitale umano dei giovani italiani emigrati all'estero tra il 2011 e il 2025, al netto degli ingressi. Risorse investite da famiglie e Stato per crescerli e…
+- [Altamura in cifre: redditi bassi, vivibilità alta, cultura viva](https://domenicofraccalvieri.it/articoli/altamura-in-cifre-redditi-bassi-vivibilita-alta-cultura-viva/): Negli ultimi giorni Altamura mi ha dato tre spunti che, messi insieme, raccontano bene la città.
 - [Ogni giorno dai nostri porti partono container vuoti.](https://domenicofraccalvieri.it/articoli/ogni-giorno-dai-nostri-porti-partono-container-vuoti/): E ogni container vuoto è un'occasione persa per il Made in Italy.
 - [Il proprietario di Zara è più ricco del proprietario di Louis Vuitton.](https://domenicofraccalvieri.it/articoli/il-proprietario-di-zara-e-piu-ricco-del-proprietario-di/): Questa notizia spiega la crisi del lusso meglio di qualsiasi report.
 - [Spagna: è caduto l'ultimo baluardo?](https://domenicofraccalvieri.it/articoli/spagna-e-caduto-l-ultimo-baluardo/): Per anni la Spagna è stata citata come l'eccezione europea. Mentre l'estrema destra cresceva in mezzo continente, a Madrid il fronte progressista teneva. Nel 2023 Sánchez aveva sorpreso…
@@ -73,5 +75,3 @@
 - [Un dato che fa pensare.](https://domenicofraccalvieri.it/articoli/un-dato-che-fa-pensare/): Secondo un grafico condiviso da Steve Rattner, circa 600 dipendenti di Anthropic avrebbero un patrimonio superiore ai 100 milioni di dollari.
 - [19 novembre 2026: una di quelle giornate particolari.](https://domenicofraccalvieri.it/articoli/19-novembre-2026-una-di-quelle-giornate-particolari/): Nello stesso giorno sono successe due cose che diranno molto di questo decennio.
 - [Chi siamo davvero come Europa?](https://domenicofraccalvieri.it/articoli/chi-siamo-davvero-come-europa/): Una domanda mi tormenta da tempo: com'è possibile che la Russia, con un'economia circa otto volte più piccola della nostra in termini nominali, sembri spesso avere più voce in capitolo di…
-- [Rate senza interessi: tutela o ennesimo freno?](https://domenicofraccalvieri.it/articoli/rate-senza-interessi-tutela-o-ennesimo-freno/): Dal 20 novembre il "compra ora, paga dopo" di PayPal, Klarna e Scalapay cambia volto: anche a tasso zero sarà trattato come credito al consumo. Verifica della capacità di rimborso, più…
-- [Ci sono progetti che meritano di essere conosciuti, e questo è uno di quelli. 📚](https://domenicofraccalvieri.it/articoli/ci-sono-progetti-che-meritano-di-essere-conosciuti-e-questo/): Gli amici del Centro Interculturale Ponte ad Oriente di Bari lanciano un percorso su Vasilij Grossman, uno dei testimoni più lucidi e coraggiosi del Novecento: «La realtà sfida alla…

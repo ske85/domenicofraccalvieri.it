@@ -8,7 +8,7 @@
 - Profilo LinkedIn: https://www.linkedin.com/in/domenico-fraccalvieri/
 - Contatti per informazioni, interviste e inviti a eventi: info@domenicofraccalvieri.it
 - Questo sito riguarda solo il Domenico Fraccalvieri CFO in Puglia: non ha legami con professionisti omonimi di altri settori o Paesi.
-- Articoli pubblicati: 315 (Energia: 47, Finanza: 111, Valori: 67, Attualità: 90), aggiornati ogni giorno.
+- Articoli pubblicati: 320 (Energia: 48, Finanza: 113, Valori: 68, Attualità: 91), aggiornati ogni giorno.
 
 ## Pagine principali
 
@@ -18,6 +18,7 @@
 
 ## Articoli recenti · Energia
 
+- [Come va il settore energetico? Diciamolo chiaramente: lo scenario non è dei migliori, e le bollette lo stanno già mostrando.](https://domenicofraccalvieri.it/articoli/come-va-il-settore-energetico-diciamolo-chiaramente-lo/): Qualche numero di questa settimana: ⚡ Il PUN medio della settimana scorsa si è fermato a 235,79 €/MWh. Sette giorni prima era a 265,84 €/MWh. Novembre è stato il mese più caro del 2026 e…
 - [Dal 1978 la Cina porta avanti la "Grande Muraglia Verde": un programma di riforestazione che punta a 100…](https://domenicofraccalvieri.it/articoli/dal-1978-la-cina-porta-avanti-la-grande-muraglia-verde-un/): Dal 1978 la Cina porta avanti la "Grande Muraglia Verde": un programma di riforestazione che punta a 100 miliardi di alberi entro il 2050 per frenare l'avanzata del deserto.
 - [Italia esportatrice netta di elettricità. Per sei giorni di fila.](https://domenicofraccalvieri.it/articoli/italia-esportatrice-netta-di-elettricita-per-sei-giorni-di/): Nei primi otto giorni di dicembre abbiamo esportato 755 GWh e importato 373 GWh, con un saldo netto di circa 0,4 TWh. Non era mai successo per così tanto tempo: il record precedente era di…
 - [Un piccolo comune italiano di 3.000 abitanti consuma, solo per la sua parte pubblica (illuminazione, scuole…](https://domenicofraccalvieri.it/articoli/un-piccolo-comune-italiano-di-3-000-abitanti-consuma-solo/): Un piccolo comune italiano di 3.000 abitanti consuma, solo per la sua parte pubblica (illuminazione, scuole, uffici), circa 300–450 MWh di elettricità l'anno.
@@ -29,10 +30,11 @@
 - [L'UE rinvia dal 2027 al 2029 l'obbligo per gli importatori di gas e petrolio di monitorare e rendicontare le…](https://domenicofraccalvieri.it/articoli/l-ue-rinvia-dal-2027-al-2029-l-obbligo-per-gli-importatori/): L'UE rinvia dal 2027 al 2029 l'obbligo per gli importatori di gas e petrolio di monitorare e rendicontare le emissioni di metano delle loro forniture.
 - [Novembre, PUN e gas: quando ci abituiamo al peggio](https://domenicofraccalvieri.it/articoli/novembre-pun-e-gas-quando-ci-abituiamo-al-peggio/): A fine giugno il gas al PSV costava circa 0,46 €/Smc. Oggi siamo stabilmente tra 0,90 e 1,00 €/Smc, con un picco di 1,13 €/Smc a fine ottobre.
 - [Fotovoltaico sì o no? Prima delle opinioni, i numeri in Italia.](https://domenicofraccalvieri.it/articoli/fotovoltaico-si-o-no-prima-delle-opinioni-i-numeri-in-italia/): ☀️ Quanto ne abbiamo • 48,3 GW installati al 30 settembre 2026 (dati Terna/Italia Solare) • 44,3 TWh prodotti nel 2025: il 14,2% della domanda elettrica nazionale
-- [Quando chi governa non sa fare impresa.](https://domenicofraccalvieri.it/articoli/quando-chi-governa-non-sa-fare-impresa/): Oggi il Consiglio dei ministri ha approvato il decreto Bollette bis, dopo due rinvii. Il ministro annuncia: "Da gennaio una riduzione media di circa 15 euro al megawattora".
 
 ## Articoli recenti · Finanza
 
+- ["Ma perché un terreno? Non era meglio un PAC?"](https://domenicofraccalvieri.it/articoli/ma-perche-un-terreno-non-era-meglio-un-pac/): Me l'ha chiesto mia moglie, e forse non ha tutti i torti. Sui numeri un piano di accumulo vince quasi sempre: è liquido, diversificato, si gestisce da un'app. Lo so.
+- [Avevamo Leonardo. Abbiamo scelto un airone.](https://domenicofraccalvieri.it/articoli/avevamo-leonardo-abbiamo-scelto-un-airone/): Lo so, parlare delle nuove banconote euro è un po' come sparare sulla Croce Rossa. Però qui il punto non è se siano belle (lo sono, illustrazioni curate e colori vivaci).
 - [Per anni il nemico è stato il contante.](https://domenicofraccalvieri.it/articoli/per-anni-il-nemico-e-stato-il-contante/): Ora che le carte l'hanno superato, il faro si sposta su chi le incassa.
 - [Leggo che in Italia solo il 2% dei contribuenti dichiara più di 100 mila euro lordi e versa un quarto…](https://domenicofraccalvieri.it/articoli/leggo-che-in-italia-solo-il-2-dei-contribuenti-dichiara-piu/): Leggo che in Italia solo il 2% dei contribuenti dichiara più di 100 mila euro lordi e versa un quarto dell'Irpef totale. E che solo il 19% supera i 35 mila.
 - [Vendere la giacca che non metti più non è evasione. È economia circolare.](https://domenicofraccalvieri.it/articoli/vendere-la-giacca-che-non-metti-piu-non-e-evasione-e/): Dal 2023 Vinted, eBay e Subito segnalano al Fisco chi supera 30 vendite o 2.000 € l'anno. L'obiettivo era legittimo: far emergere i finti privati che rivendono in modo professionale e in…
@@ -43,12 +45,11 @@
 - [Fringe benefit auto aziendali: arrivano i correttivi.](https://domenicofraccalvieri.it/articoli/fringe-benefit-auto-aziendali-arrivano-i-correttivi/): 🚗 Fringe benefit auto aziendali: arrivano i correttivi. Ecco tutte le novità (e perché vanno gestite entro i conguagli di fine anno)
 - [Diciamolo chiaramente: Piazza Affari e Wall Street non giocano lo stesso sport. 🇮🇹🇺🇸](https://domenicofraccalvieri.it/articoli/diciamolo-chiaramente-piazza-affari-e-wall-street-non/): Ogni volta che il FTSE MIB fa un record leggo: “Milano come New York”. No. Vediamo i numeri.
 - [Partite IVA in Gestione separata: ISCRO 2027, cosa sappiamo (e cosa no) 👇](https://domenicofraccalvieri.it/articoli/partite-iva-in-gestione-separata-iscro-2027-cosa-sappiamo-e/): L'ISCRO è l'indennità INPS per gli autonomi che hanno subito un forte calo di reddito. Per il 2027 le stime parlano di:
-- [Economia, mercati e finanza locale: il punto sulla Puglia](https://domenicofraccalvieri.it/articoli/economia-mercati-e-finanza-locale-il-punto-sulla-puglia/): L'economia regionale cresce, spinta da cantieri, turismo ed export. Ma i conti di enti pubblici e Comuni sono sotto pressione. Le notizie da seguire 👇
-- [32 anni, nessuna dichiarazione dei redditi: «Di cosa vivi?»](https://domenicofraccalvieri.it/articoli/32-anni-nessuna-dichiarazione-dei-redditi-di-cosa-vivi/): È la proposta di Alberto Brambilla (Itinerari Previdenziali): l'Agenzia delle Entrate dovrebbe convocare chi arriva a 32 anni senza aver mai presentato una dichiarazione, per far emergere…
 
 ## Articoli recenti · Valori
 
 - [Elezioni FIGC: cosa c'è di nuovo?](https://domenicofraccalvieri.it/articoli/elezioni-figc-cosa-c-e-di-nuovo/): Niente. Ed è proprio questo il problema. Domenica, a Doha, i ragazzi dell'Under 17 hanno scritto la storia: campioni del mondo per la prima volta, pochi mesi dopo aver vinto anche l'Europeo.
+- [L'europeo medio, ieri sera, mentre ascolta il brindisi del padrone di casa alla cena del G20 a Mar-a-Lago:](https://domenicofraccalvieri.it/articoli/l-europeo-medio-ieri-sera-mentre-ascolta-il-brindisi-del/): 🍷 "Alcuni di voi non mi piacciono. Devo essere onesto. Ce ne sono alcuni che non rispetto minimamente."
 - [Il Colosseo concesso ad uno Youtuber come set per un reality, per circa 2 milioni di euro.](https://domenicofraccalvieri.it/articoli/il-colosseo-concesso-ad-uno-youtuber-come-set-per-un-reality/): Il Colosseo concesso ad uno Youtuber come set per un reality, per circa 2 milioni di euro. Un ministro dice che valeva 50 milioni. Il Comune dice che la gestione dovrebbe essere sua.
 - [Il mercato abbassa i prezzi per tenere alti i volumi. Intanto i costi continuano a salire.](https://domenicofraccalvieri.it/articoli/il-mercato-abbassa-i-prezzi-per-tenere-alti-i-volumi-intanto/): Che scelta fare? La tentazione è seguire la corrente: tagliare il listino, difendere il fatturato, "tenere la posizione". Ma vendere di più guadagnando di meno, o perdendo, non è una…
 - [Chi ha di più deve dare di più.](https://domenicofraccalvieri.it/articoli/chi-ha-di-piu-deve-dare-di-piu/): A 96 anni Warren Buffett ha appena donato altri 5,5 miliardi di dollari in azioni Berkshire alle fondazioni della sua famiglia. Non è un gesto isolato: dal 2006 sta restituendo quasi tutto…
@@ -59,10 +60,10 @@
 - [Il silenzio in riunione non è mai neutro.](https://domenicofraccalvieri.it/articoli/il-silenzio-in-riunione-non-e-mai-neutro/): Spesso lo leggiamo male: – "Nessuna domanda? Bene, siamo allineati." – "Non interviene mai, forse non è competente." – "Meno obiezioni, più velocità."
 - [In Svizzera un manager guadagna il 174% in più di un collega italiano.](https://domenicofraccalvieri.it/articoli/in-svizzera-un-manager-guadagna-il-174-in-piu-di-un-collega/): In Svizzera un manager guadagna il 174% in più di un collega italiano. In Germania il 40% in più. Nel Regno Unito quasi il 60%.
 - [Si parla molto delle cifre che i dipendenti di alcune aziende tech hanno in azioni.](https://domenicofraccalvieri.it/articoli/si-parla-molto-delle-cifre-che-i-dipendenti-di-alcune/): A me colpisce un'altra cosa. Quando la condivisione di un progetto è reale, non un bonus simbolico ma una quota vera di ciò che si costruisce, nessuno è più attaccato a quel progetto delle…
-- ["I manager guadagnano milioni."](https://domenicofraccalvieri.it/articoli/i-manager-guadagnano-milioni/): Sì, ma quali manager? La cifra che gira di più è la media di 2,65 milioni l'anno per un CEO in Italia. È vera, però riguarda le società quotate in Borsa, cioè poche decine di aziende.
 
 ## Articoli recenti · Attualità
 
+- [Per decine di migliaia di anni l'umanità è stata, economicamente, piatta.](https://domenicofraccalvieri.it/articoli/per-decine-di-migliaia-di-anni-l-umanita-e-stata/): Cacciatori-raccoglitori in Africa, in Europa, in Asia: tutti vivevano più o meno con lo stesso poco. Nessun popolo era 100 volte più ricco di un altro.
 - [Avete notato quanti polsi fasciati si vedono oggi in campo? 🤔](https://domenicofraccalvieri.it/articoli/avete-notato-quanti-polsi-fasciati-si-vedono-oggi-in-campo/): Riguardando le partite di 15-20 anni fa, quasi non se ne vedevano. Oggi sono ovunque, e in certe squadre sembrano quasi parte della divisa.
 - [L'Europa non funziona, spiegata semplice.](https://domenicofraccalvieri.it/articoli/l-europa-non-funziona-spiegata-semplice/): All'agricoltore europeo vietiamo i fitofarmaci più pericolosi.
 - [173,5 miliardi di euro.](https://domenicofraccalvieri.it/articoli/173-5-miliardi-di-euro/): È il valore stimato del capitale umano dei giovani italiani emigrati all'estero tra il 2011 e il 2025, al netto degli ingressi. Risorse investite da famiglie e Stato per crescerli e…
@@ -74,4 +75,3 @@
 - [A volte mi chiedo quanto valga essere leali e avere la schiena dritta.](https://domenicofraccalvieri.it/articoli/a-volte-mi-chiedo-quanto-valga-essere-leali-e-avere-la/): Io, a differenza di altri, posso rispondere: tanto. Tanti soldi.
 - [Vi è mai capitato di subire un "deepfake" sul lavoro?](https://domenicofraccalvieri.it/articoli/vi-e-mai-capitato-di-subire-un-deepfake-sul-lavoro/): Non parlo di video falsi creati con l'intelligenza artificiale. Parlo di quelli più vecchi e più comuni: le montature.
 - [Da Napoli a Boston, con un'idea per cambiare la chemioterapia. 🇮🇹🔬](https://domenicofraccalvieri.it/articoli/da-napoli-a-boston-con-un-idea-per-cambiare-la-chemioterapia/): Laura Indolfi si è laureata alla Federico II di Napoli. Poi è arrivata negli USA, nei laboratori del MIT di Elazer Edelman e Bob Langer. Nel 2014 ha fondato con alcuni colleghi PanTher…
-- [Un dato che fa pensare.](https://domenicofraccalvieri.it/articoli/un-dato-che-fa-pensare/): Secondo un grafico condiviso da Steve Rattner, circa 600 dipendenti di Anthropic avrebbero un patrimonio superiore ai 100 milioni di dollari.

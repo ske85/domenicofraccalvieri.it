@@ -8,7 +8,7 @@
 - Profilo LinkedIn: https://www.linkedin.com/in/domenico-fraccalvieri/
 - Contatti per informazioni, interviste e inviti a eventi: info@domenicofraccalvieri.it
 - Questo sito riguarda solo il Domenico Fraccalvieri CFO in Puglia: non ha legami con professionisti omonimi di altri settori o Paesi.
-- Articoli pubblicati: 321 (Energia: 48, Finanza: 113, Valori: 68, Attualità: 92), aggiornati ogni giorno.
+- Articoli pubblicati: 325 (Energia: 50, Finanza: 113, Valori: 68, Attualità: 94), aggiornati ogni giorno.
 
 ## Pagine principali
 
@@ -18,7 +18,9 @@
 
 ## Articoli recenti · Energia
 
+- [MACSE 2029: ecco dove sorgeranno le nuove maxi-batterie](https://domenicofraccalvieri.it/articoli/macse-2029-ecco-dove-sorgeranno-le-nuove-maxi-batterie/): Il 24 novembre Terna ha assegnato tutti i 16 GWh di accumuli messi in gara per il 2029: 16 progetti, solo batterie agli ioni di litio. Il prezzo medio ponderato è sceso a 11.382 €/MWh-anno…
 - [Come va il settore energetico? Diciamolo chiaramente: lo scenario non è dei migliori, e le bollette lo stanno già mostrando.](https://domenicofraccalvieri.it/articoli/come-va-il-settore-energetico-diciamolo-chiaramente-lo/): Qualche numero di questa settimana: ⚡ Il PUN medio della settimana scorsa si è fermato a 235,79 €/MWh. Sette giorni prima era a 265,84 €/MWh. Novembre è stato il mese più caro del 2026 e…
+- [Cosa c'entra l'ETS con la bolletta della luce? Più di quanto pensiamo.](https://domenicofraccalvieri.it/articoli/cosa-c-entra-l-ets-con-la-bolletta-della-luce-piu-di-quanto/): In questi giorni si parla della riforma dell'ETS, il mercato europeo della CO₂, su cui l'Italia si è messa di traverso a Bruxelles. Sembra una questione per addetti ai lavori. Non lo è.
 - [Dal 1978 la Cina porta avanti la "Grande Muraglia Verde": un programma di riforestazione che punta a 100…](https://domenicofraccalvieri.it/articoli/dal-1978-la-cina-porta-avanti-la-grande-muraglia-verde-un/): Dal 1978 la Cina porta avanti la "Grande Muraglia Verde": un programma di riforestazione che punta a 100 miliardi di alberi entro il 2050 per frenare l'avanzata del deserto.
 - [Italia esportatrice netta di elettricità. Per sei giorni di fila.](https://domenicofraccalvieri.it/articoli/italia-esportatrice-netta-di-elettricita-per-sei-giorni-di/): Nei primi otto giorni di dicembre abbiamo esportato 755 GWh e importato 373 GWh, con un saldo netto di circa 0,4 TWh. Non era mai successo per così tanto tempo: il record precedente era di…
 - [Un piccolo comune italiano di 3.000 abitanti consuma, solo per la sua parte pubblica (illuminazione, scuole…](https://domenicofraccalvieri.it/articoli/un-piccolo-comune-italiano-di-3-000-abitanti-consuma-solo/): Un piccolo comune italiano di 3.000 abitanti consuma, solo per la sua parte pubblica (illuminazione, scuole, uffici), circa 300–450 MWh di elettricità l'anno.
@@ -28,8 +30,6 @@
 - [Energia: ottobre da record e una transizione ancora "addizionale"](https://domenicofraccalvieri.it/articoli/energia-ottobre-da-record-e-una-transizione-ancora/): Il mese di ottobre ha lasciato numeri importanti sui mercati energetici. I punti principali:
 - [In Cina c'è un palazzo in cui non abita nessuno.](https://domenicofraccalvieri.it/articoli/in-cina-c-e-un-palazzo-in-cui-non-abita-nessuno/): A Rudong, vicino a Shanghai, blocchi di cemento vengono sollevati quando il vento produce più energia di quanta ne serva, e fatti scendere quando la rete ne ha bisogno. È una batteria a…
 - [L'UE rinvia dal 2027 al 2029 l'obbligo per gli importatori di gas e petrolio di monitorare e rendicontare le…](https://domenicofraccalvieri.it/articoli/l-ue-rinvia-dal-2027-al-2029-l-obbligo-per-gli-importatori/): L'UE rinvia dal 2027 al 2029 l'obbligo per gli importatori di gas e petrolio di monitorare e rendicontare le emissioni di metano delle loro forniture.
-- [Novembre, PUN e gas: quando ci abituiamo al peggio](https://domenicofraccalvieri.it/articoli/novembre-pun-e-gas-quando-ci-abituiamo-al-peggio/): A fine giugno il gas al PSV costava circa 0,46 €/Smc. Oggi siamo stabilmente tra 0,90 e 1,00 €/Smc, con un picco di 1,13 €/Smc a fine ottobre.
-- [Fotovoltaico sì o no? Prima delle opinioni, i numeri in Italia.](https://domenicofraccalvieri.it/articoli/fotovoltaico-si-o-no-prima-delle-opinioni-i-numeri-in-italia/): ☀️ Quanto ne abbiamo • 48,3 GW installati al 30 settembre 2026 (dati Terna/Italia Solare) • 44,3 TWh prodotti nel 2025: il 14,2% della domanda elettrica nazionale
 
 ## Articoli recenti · Finanza
 
@@ -63,6 +63,8 @@
 
 ## Articoli recenti · Attualità
 
+- [Due finaliste del Mondiale Under 17. Due mondi diversi.](https://domenicofraccalvieri.it/articoli/due-finaliste-del-mondiale-under-17-due-mondi-diversi/): 🇪🇸 Spagna: 6 giocatori già in prima o seconda serie, oltre 2.100 minuti tra i professionisti.
+- [Il Tribunale di Rimini ha dichiarato illegittimi i licenziamenti collettivi di un noto gruppo della moda.](https://domenicofraccalvieri.it/articoli/il-tribunale-di-rimini-ha-dichiarato-illegittimi-i/): In breve: 🔹 La procedura riguardava 540 dipendenti, ma le graduatorie ne includevano solo 366 🔹 Circa 70 ex dipendenti, assistiti dalla Cgil, hanno fatto ricorso
 - [1000 collegamenti. 🎉](https://domenicofraccalvieri.it/articoli/1000-collegamenti/): Non è il numero in sé a rendermi felice, ma quello che c'è dietro: conversazioni, consigli, opportunità, punti di vista diversi dal mio che mi hanno fatto crescere.
 - [Per decine di migliaia di anni l'umanità è stata, economicamente, piatta.](https://domenicofraccalvieri.it/articoli/per-decine-di-migliaia-di-anni-l-umanita-e-stata/): Cacciatori-raccoglitori in Africa, in Europa, in Asia: tutti vivevano più o meno con lo stesso poco. Nessun popolo era 100 volte più ricco di un altro.
 - [Avete notato quanti polsi fasciati si vedono oggi in campo? 🤔](https://domenicofraccalvieri.it/articoli/avete-notato-quanti-polsi-fasciati-si-vedono-oggi-in-campo/): Riguardando le partite di 15-20 anni fa, quasi non se ne vedevano. Oggi sono ovunque, e in certe squadre sembrano quasi parte della divisa.
@@ -73,5 +75,3 @@
 - [Il proprietario di Zara è più ricco del proprietario di Louis Vuitton.](https://domenicofraccalvieri.it/articoli/il-proprietario-di-zara-e-piu-ricco-del-proprietario-di/): Questa notizia spiega la crisi del lusso meglio di qualsiasi report.
 - [Spagna: è caduto l'ultimo baluardo?](https://domenicofraccalvieri.it/articoli/spagna-e-caduto-l-ultimo-baluardo/): Per anni la Spagna è stata citata come l'eccezione europea. Mentre l'estrema destra cresceva in mezzo continente, a Madrid il fronte progressista teneva. Nel 2023 Sánchez aveva sorpreso…
 - [Addio al registro delle attività di trattamento? Non così in fretta. 🗂️](https://domenicofraccalvieri.it/articoli/addio-al-registro-delle-attivita-di-trattamento-non-cosi-in/): Lo scorso 24 novembre Strasburgo ha dato il primo via libera all'Omnibus IV, il pacchetto europeo che ritocca, tra le altre cose, l'art. 30 del Regolamento.
-- [A volte mi chiedo quanto valga essere leali e avere la schiena dritta.](https://domenicofraccalvieri.it/articoli/a-volte-mi-chiedo-quanto-valga-essere-leali-e-avere-la/): Io, a differenza di altri, posso rispondere: tanto. Tanti soldi.
-- [Vi è mai capitato di subire un "deepfake" sul lavoro?](https://domenicofraccalvieri.it/articoli/vi-e-mai-capitato-di-subire-un-deepfake-sul-lavoro/): Non parlo di video falsi creati con l'intelligenza artificiale. Parlo di quelli più vecchi e più comuni: le montature.

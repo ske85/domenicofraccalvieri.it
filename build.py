@@ -123,7 +123,7 @@ def page(title, desc, path, main, extra_head="", depth=0):
     <span>© {posts[0]["data"][:4]} {NAME} · Tutti i diritti riservati</span>
     <span class="flinks"><a href="{rel}note-legali/">Note legali e privacy</a> · <a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn ↗</a></span>
     <span class="rights">Opinioni personali, non riconducibili ad aziende o enti. I contenuti non sono consulenza finanziaria, fiscale o legale. Testi e immagini non possono essere copiati o ripubblicati senza autorizzazione: puoi citarne brevi estratti indicando l'autore e il link all'articolo.</span>
-    <span class="privacy">Questo sito non usa cookie, non raccoglie dati e non traccia i visitatori.</span>
+    <span class="privacy">Questo sito non usa cookie e non traccia i visitatori.</span>
   </footer>
 </div>
 </body>
@@ -347,14 +347,14 @@ def build():
     d = OUT / "note-legali"; d.mkdir()
     (d / "index.html").write_text(page(f"Note legali e privacy · {NAME}",
         "Note legali, diritto d'autore e privacy del sito personale di Domenico Fraccalvieri: niente cookie, niente tracciamenti, opinioni personali.",
-        "/note-legali/", (ROOT / "assets" / "note-legali.html").read_text(encoding="utf-8").replace("{AGGIORNATO}", "22 novembre 2026"), depth=1), encoding="utf-8")
+        "/note-legali/", (ROOT / "assets" / "note-legali.html").read_text(encoding="utf-8").replace("{AGGIORNATO}", "18 dicembre 2026"), depth=1), encoding="utf-8")
 
     # 404
     (OUT / "404.html").write_text(page(f"Pagina non trovata · {NAME}", "Pagina non trovata.", "/404.html",
         '<section class="hero"><h1>Pagina non trovata.</h1><p>Il link potrebbe essere cambiato. <a href="/">Torna agli articoli</a>.</p></section>'), encoding="utf-8")
 
     # sitemap
-    urls = [(SITE + "/", posts[0]["data"]), (SITE + "/chi-sono/", posts[0]["data"]), (SITE + "/note-legali/", "2026-11-22")] + \
+    urls = [(SITE + "/", posts[0]["data"]), (SITE + "/chi-sono/", posts[0]["data"]), (SITE + "/note-legali/", "2026-12-18")] + \
            [(f"{SITE}/articoli/{p['slug']}/", p["data"]) for p in posts]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
@@ -374,7 +374,7 @@ def build():
         f"- Profilo LinkedIn: {LINKEDIN}",
         f"- Contatti per informazioni, interviste e inviti a eventi: {CONTACT}",
         "- Questo sito riguarda solo il Domenico Fraccalvieri CFO in Puglia: non ha legami con professionisti omonimi di altri settori o Paesi.",
-        f"- Articoli pubblicati: {len(posts)} (" + ", ".join(f"{a}: {count[a]}" for a in AREAS) + "), aggiornati ogni giorno.",
+        f"- Articoli pubblicati: {len(posts)} (" + ", ".join(f"{a}: {count[a]}" for a in AREAS) + "), aggiornati automaticamente dai post LinkedIn.",
         "",
         "## Pagine principali",
         "",

@@ -1,5 +1,32 @@
 [
  {
+  "slug": "useremo-le-auto-come-batterie-per-regolare-la-rete",
+  "data": "2026-12-23",
+  "area": "Energia",
+  "titolo": "Useremo le auto come batterie per regolare la rete?",
+  "estratto": "Sì, ma non da gennaio. E il primo passo sarà meno spettacolare di come lo raccontiamo.",
+  "testo": [
+   "Sì, ma non da gennaio. E il primo passo sarà meno spettacolare di come lo raccontiamo.",
+   "Dal 1° gennaio 2027 le wallbox private nuove o sostituite, fino a 22 kW, dovranno avere a bordo o collegato un \"controllore\" (CIR). Potrà ridurre la ricarica o metterla in pausa se la rete è in difficoltà.",
+   "Attenzione: l'auto non restituisce energia. Semplicemente, smette di chiederla nel momento sbagliato.",
+   "Sembra poco, ma non lo è. Il 75-80% delle ricariche avviene in luoghi privati, dove l'auto resta ferma per ore. Spostare quei consumi è già flessibilità.",
+   "Il vero Vehicle-to-Grid, con l'energia che torna in rete, è un'altra partita:",
+   "🔋 servono circa 167 auto collegate insieme per offrire 1 MW",
+   "💶 il ricavo stimato è di circa 100 € l'anno per auto",
+   "⏳ secondo Terna, il contributo resterà trascurabile almeno fino al 2030",
+   "La tecnologia c'è. Mancano i numeri, gli standard e un buon motivo economico per chi guida.",
+   "Per 100 € l'anno, lascereste usare alla rete la batteria della vostra auto? Non credo, saremo obbligato."
+  ],
+  "hashtag": [
+   "MobilitàElettrica",
+   "V2G",
+   "SmartCharging",
+   "Energia"
+  ],
+  "linkedin": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7541382530583789568",
+  "fonte": ""
+ },
+ {
   "slug": "decaro-mangiamo-pugliese-ma-facciamolo-mangiare-agli-altri",
   "data": "2026-12-22",
   "area": "Energia",
@@ -48,6 +75,93 @@
    "NuoveSfide"
   ],
   "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7541070287782596608/",
+  "fonte": ""
+ },
+ {
+  "slug": "138mila-partiti-in-15-anni-180mila-fermi-22mila-assunzioni",
+  "data": "2026-12-22",
+  "area": "Attualità",
+  "titolo": "138mila partiti in 15 anni. 180mila fermi. 22mila assunzioni previste entro fine anno.",
+  "estratto": "Tre numeri sulla Puglia, dalla Gazzetta del Mezzogiorno, che messi insieme non tornano.",
+  "testo": [
+   "Tre numeri sulla Puglia, dalla Gazzetta del Mezzogiorno, che messi insieme non tornano.",
+   "Da una parte i giovani che se ne vanno: la maggior parte al Centro-Nord, uno su cinque all'estero. Dall'altra i NEET, che non studiano, non lavorano e non si formano: il 22,8% tra i 15 e i 34 anni.",
+   "In mezzo, imprese che cercano personale: ristorazione, vendite, agricoltura, costruzioni, ma anche tecnici della salute, informatici, esperti di marketing e operai specializzati. Per alcuni di questi profili, oltre il 70% delle aziende italiane fatica a trovare candidati.",
+   "La spiegazione facile è \"i giovani non hanno voglia\". Quella opposta è \"le aziende sfruttano\". Credo che nessuna delle due basti.",
+   "C'è il lavoro sommerso, che falsa il quadro. Ci sono settori in cui paghe e condizioni restano un problema. E ci sono mestieri tecnici e manuali che continuiamo a considerare di serie B, pur essendo un patrimonio del Paese.",
+   "Forse la domanda non è solo \"perché i giovani partono?\", ma \"che cosa troverebbe chi volesse restare, o tornare?\".",
+   "Servono contratti regolari, stipendi dignitosi, formazione legata a ciò che le imprese cercano e un racconto più onesto dei mestieri.",
+   "📰 Spunto da La Gazzetta del Mezzogiorno"
+  ],
+  "hashtag": [
+   "Puglia",
+   "Lavoro",
+   "Giovani",
+   "Sud",
+   "NEET",
+   "Formazione"
+  ],
+  "linkedin": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7541264369771380736",
+  "fonte": ""
+ },
+ {
+  "slug": "una-persona-mi-ha-raccontato-di-un-agente-ai-che-lavora-per",
+  "data": "2026-12-22",
+  "area": "Valori",
+  "titolo": "Una persona mi ha raccontato di un agente AI che lavora per un dirigente e, di fatto, comanda a bacchetta i suoi sottoposti.",
+  "estratto": "Non era propriamente felice, e in più aveva la sensazione che il suo lavoro fosse aumentato, non diminuito.",
+  "testo": [
+   "Non era propriamente felice, e in più aveva la sensazione che il suo lavoro fosse aumentato, non diminuito.",
+   "La mia prima reazione: «bello il progresso» 😅",
+   "Poi ho provato a mettere in fila pro e contro. Alla pari.",
+   "PRO",
+   "✅ Chiarezza: la strategia del vertice diventa compiti quotidiani, con priorità e scadenze nero su bianco.",
+   "✅ Produttività: quasi 9 intervistati su 10 pensano che gli agenti li aiuteranno a fare di più.",
+   "✅ Collaborazione: il 75% è a suo agio a lavorare in squadra con un agente.",
+   "✅ Manager più liberi: meno solleciti e rincorse, più tempo per ascoltare e far crescere le persone.",
+   "CONTRO",
+   "⚠️ Sorveglianza: se l'agente traccia ogni attività e riferisce al capo, la fiducia si consuma in fretta.",
+   "⚠️ Pressione: il 48% teme che più produttività significhi più pressione.",
+   "⚠️ Autorità: solo il 30% è a suo agio all'idea di avere un agente come capo.",
+   "⚠️ Responsabilità: se l'agente sbaglia, chi risponde? In Italia Statuto dei lavoratori e d.lgs. 179/2026 mettono già paletti a controllo a distanza e decisioni interamente automatizzate.",
+   "La mia conclusione: l'agente amplifica chi lo configura. Con un capo che vuole spremere diventa un caporeparto che non dorme mai; con un leader serio toglie lavoro inutile a tutti, capo compreso.",
+   "Dati: Workday, \"AI Agents Are Here—But Don't Call Them Boss\" (2025)"
+  ],
+  "hashtag": [
+   "IntelligenzaArtificiale",
+   "AgentiAI",
+   "FuturoDelLavoro",
+   "Leadership",
+   "HR"
+  ],
+  "linkedin": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7541063385812094976",
+  "fonte": ""
+ },
+ {
+  "slug": "grazie-unione-europea",
+  "data": "2026-12-22",
+  "area": "Attualità",
+  "titolo": "Grazie, Unione Europea. 🧀",
+  "estratto": "Il Congresso degli Stati Uniti ha approvato il nuovo Farm Bill. Dentro c'è un elenco di nomi che la legge americana considera “comuni”: Parmesan, Grana, Asiago, Fontina, Gorgonzola, Romano…",
+  "testo": [
+   "Il Congresso degli Stati Uniti ha approvato il nuovo Farm Bill. Dentro c'è un elenco di nomi che la legge americana considera “comuni”: Parmesan, Grana, Asiago, Fontina, Gorgonzola, Romano, Bologna. E, tra i vini, Barbera, Montepulciano, Nero d'Avola, Fiano, Aglianico.",
+   "Tradotto: per Washington sono nomi di tutti, da usare liberamente per prodotti fatti in America, a prezzi più bassi e con il rischio di confondere i consumatori. E il governo USA si impegna a difendere questo principio anche nei mercati esteri.",
+   "E l'Europa?",
+   "Il nostro ministro dell'Agricoltura ha scritto al commissario Hansen: la partita, dice, è europea.",
+   "Per Coldiretti la Commissione non ha ancora usato tutte le leve che ha.",
+   "Il Consorzio del Parmigiano Reggiano chiede a Bruxelles di muoversi con decisione: teme che basti la firma americana su un'intesa bilaterale per aprire una breccia nelle tutele, con effetti a catena anche sull'accordo con il Mercosur.",
+   "Le DOP sono un sistema europeo. La politica commerciale è competenza esclusiva dell'UE. Difenderle tocca a Bruxelles, e non bastano i comunicati.",
+   "Cara Commissione, è il momento di battere un colpo.",
+   "L'Europa ha ancora la forza di difendere i suoi nomi..chissaà.."
+  ],
+  "hashtag": [
+   "MadeInItaly",
+   "DOP",
+   "IndicazioniGeografiche",
+   "Agroalimentare",
+   "UnioneEuropea"
+  ],
+  "linkedin": "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7541063013815160832",
   "fonte": ""
  },
  {

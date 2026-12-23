@@ -1,5 +1,5 @@
 {
- "post_ricevuti_da_linkedin": 455,
+ "post_ricevuti_da_linkedin": 457,
  "campi": [
   "Date",
   "MediaUrl",
@@ -9,13 +9,13 @@
   "Visibility"
  ],
  "post_piu_recente_su_linkedin": "2026-12-23",
- "articoli_sul_sito": 338,
+ "articoli_sul_sito": 339,
  "modificati_su_linkedin_e_aggiornati": 0,
  "cancellati_su_linkedin_e_rimossi": 0,
  "diagnosi": {
   "risposta_post": "200, elementi: 1",
   "eventi_registro": {
-   "ugcPosts:CREATE": 47,
+   "ugcPosts:CREATE": 49,
    "ugcPosts:UPDATE": 1
   }
  }

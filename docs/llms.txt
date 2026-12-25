@@ -8,7 +8,7 @@
 - Profilo LinkedIn: https://www.linkedin.com/in/domenico-fraccalvieri/
 - Contatti per informazioni, interviste e inviti a eventi: info@domenicofraccalvieri.it
 - Questo sito riguarda solo il Domenico Fraccalvieri CFO in Puglia: non ha legami con professionisti omonimi di altri settori o Paesi.
-- Articoli pubblicati: 339 (Energia: 54, Finanza: 118, Valori: 69, Attualità: 98), aggiornati automaticamente dai post LinkedIn.
+- Articoli pubblicati: 342 (Energia: 55, Finanza: 119, Valori: 69, Attualità: 99), aggiornati automaticamente dai post LinkedIn.
 
 ## Pagine principali
 
@@ -18,6 +18,7 @@
 
 ## Articoli recenti · Energia
 
+- [Buon Natale.](https://domenicofraccalvieri.it/articoli/buon-natale/): Lavoro nell'energia e passo l'anno tra prezzi, consumi, reti e bollette.
 - [Useremo le auto come batterie per regolare la rete?](https://domenicofraccalvieri.it/articoli/useremo-le-auto-come-batterie-per-regolare-la-rete/): Sì, ma non da gennaio. E il primo passo sarà meno spettacolare di come lo raccontiamo.
 - [𝗗𝗘𝗖𝗔𝗥𝗢. 𝗠𝗔𝗡𝗚𝗜𝗔𝗠𝗢 𝗣𝗨𝗚𝗟𝗜𝗘𝗦𝗘. 𝗠𝗔 𝗙𝗔𝗖𝗖𝗜𝗔𝗠𝗢𝗟𝗢 𝗠𝗔𝗡𝗚𝗜𝗔𝗥𝗘 𝗔𝗚𝗟𝗜 𝗔𝗟𝗧𝗥𝗜.](https://domenicofraccalvieri.it/articoli/decaro-mangiamo-pugliese-ma-facciamolo-mangiare-agli-altri/): Nel video di Natale pubblicato sul suo profilo Instagram, il presidente Antonio Decaro invita a scegliere prodotti pugliesi, durante le feste e tutto l'anno.
 - [Un dipendente di un famoso Brand di auto è stato licenziato per una truffa sul carburante: lo usava per sé e…](https://domenicofraccalvieri.it/articoli/un-dipendente-di-un-famoso-brand-di-auto-e-stato-licenziato/): Un dipendente di un famoso Brand di auto è stato licenziato per una truffa sul carburante: lo usava per sé e lo rivendeva. Il licenziamento è stato confermato.
@@ -29,10 +30,10 @@
 - [Italia esportatrice netta di elettricità. Per sei giorni di fila.](https://domenicofraccalvieri.it/articoli/italia-esportatrice-netta-di-elettricita-per-sei-giorni-di/): Nei primi otto giorni di dicembre abbiamo esportato 755 GWh e importato 373 GWh, con un saldo netto di circa 0,4 TWh. Non era mai successo per così tanto tempo: il record precedente era di…
 - [Un piccolo comune italiano di 3.000 abitanti consuma, solo per la sua parte pubblica (illuminazione, scuole…](https://domenicofraccalvieri.it/articoli/un-piccolo-comune-italiano-di-3-000-abitanti-consuma-solo/): Un piccolo comune italiano di 3.000 abitanti consuma, solo per la sua parte pubblica (illuminazione, scuole, uffici), circa 300–450 MWh di elettricità l'anno.
 - [Numero a tre cifre per le utility: a che punto siamo?](https://domenicofraccalvieri.it/articoli/numero-a-tre-cifre-per-le-utility-a-che-punto-siamo/): A dicembre 2025 il messaggio era semplice: "da febbraio 2026 vedrai tre cifre sul display e saprai che è la tua banca o il tuo fornitore di luce e gas".
-- [Un cittadino medio del Lussemburgo produce circa 400 volte quanto uno del Burundi.](https://domenicofraccalvieri.it/articoli/un-cittadino-medio-del-lussemburgo-produce-circa-400-volte/): Davanti a un divario così, la risposta istintiva è: chi ha di più deve dare di più.
 
 ## Articoli recenti · Finanza
 
+- [Compensazioni IVA oltre soglia: il nuovo tetto di 2 milioni può cancellare le vecchie sanzioni?](https://domenicofraccalvieri.it/articoli/compensazioni-iva-oltre-soglia-il-nuovo-tetto-di-2-milioni/): Per la Corte di giustizia tributaria di secondo grado della Puglia, sì (sent. n. 2989/2026).
 - [L'ex Popolare di Bari non è più un problema da gestire. È un'opportunità da cogliere.](https://domenicofraccalvieri.it/articoli/l-ex-popolare-di-bari-non-e-piu-un-problema-da-gestire-e-un/): Sette anni fa era una banca commissariata. Oggi un gruppo privato solido come Credem firma per acquisirne circa il 97%, con una valutazione di 450 milioni per l'intero capitale.
 - [A volte basta un po' di giudizio per rendere la burocrazia meno inutile.](https://domenicofraccalvieri.it/articoli/a-volte-basta-un-po-di-giudizio-per-rendere-la-burocrazia/): Un esempio arriva dalla Corte di giustizia tributaria di primo grado di Roma (sentenza n. 13148/2026, ne parla ItaliaOggi).
 - [Quando volare è un business nascosto](https://domenicofraccalvieri.it/articoli/quando-volare-e-un-business-nascosto/): Ventuno aerei privati, oltre 10,5 milioni di euro di valore, e il Fisco non ne sapeva nulla.
@@ -44,7 +45,6 @@
 - [Leggo che in Italia solo il 2% dei contribuenti dichiara più di 100 mila euro lordi e versa un quarto…](https://domenicofraccalvieri.it/articoli/leggo-che-in-italia-solo-il-2-dei-contribuenti-dichiara-piu/): Leggo che in Italia solo il 2% dei contribuenti dichiara più di 100 mila euro lordi e versa un quarto dell'Irpef totale. E che solo il 19% supera i 35 mila.
 - [Vendere la giacca che non metti più non è evasione. È economia circolare.](https://domenicofraccalvieri.it/articoli/vendere-la-giacca-che-non-metti-piu-non-e-evasione-e/): Dal 2023 Vinted, eBay e Subito segnalano al Fisco chi supera 30 vendite o 2.000 € l'anno. L'obiettivo era legittimo: far emergere i finti privati che rivendono in modo professionale e in…
 - [990 articoli. 20 libri. 3 parti.](https://domenicofraccalvieri.it/articoli/990-articoli-20-libri-3-parti/): Il Consiglio dei ministri ha approvato in via preliminare il primo Codice tributario della storia d'Italia. Ci avevano provato Vanoni e Visentini, senza riuscirci. Il risultato è storico…
-- [Una tassa che nessuno ha votato, ma che tutti paghiamo.](https://domenicofraccalvieri.it/articoli/una-tassa-che-nessuno-ha-votato-ma-che-tutti-paghiamo/): Si chiama fiscal drag (drenaggio fiscale). Oggi i prezzi crescono di oltre 5 euro ogni 100, ma gli scaglioni IRPEF restano fermi. Il risultato:
 
 ## Articoli recenti · Valori
 
@@ -63,6 +63,7 @@
 
 ## Articoli recenti · Attualità
 
+- [Essere dipendente sì, ma fino a quando?](https://domenicofraccalvieri.it/articoli/essere-dipendente-si-ma-fino-a-quando/): Il lavoro dipendente offre cose preziose: stabilità, competenze, relazioni, la possibilità di imparare anche dagli errori.
 - [Dopo sei anni, quasi sette, è arrivato il momento di salutare Energia Comune .](https://domenicofraccalvieri.it/articoli/dopo-sei-anni-quasi-sette-e-arrivato-il-momento-di-salutare/): Non è stata una scelta facile, perché qui ho trovato molto più di un lavoro: un progetto in cui credere, sfide che mi hanno fatto crescere e persone straordinarie con cui costruire qualcosa…
 - [138mila partiti in 15 anni. 180mila fermi. 22mila assunzioni previste entro fine anno.](https://domenicofraccalvieri.it/articoli/138mila-partiti-in-15-anni-180mila-fermi-22mila-assunzioni/): Tre numeri sulla Puglia, dalla Gazzetta del Mezzogiorno, che messi insieme non tornano.
 - [Grazie, Unione Europea. 🧀](https://domenicofraccalvieri.it/articoli/grazie-unione-europea/): Il Congresso degli Stati Uniti ha approvato il nuovo Farm Bill. Dentro c'è un elenco di nomi che la legge americana considera “comuni”: Parmesan, Grana, Asiago, Fontina, Gorgonzola, Romano…
@@ -74,4 +75,3 @@
 - [Avete notato quanti polsi fasciati si vedono oggi in campo? 🤔](https://domenicofraccalvieri.it/articoli/avete-notato-quanti-polsi-fasciati-si-vedono-oggi-in-campo/): Riguardando le partite di 15-20 anni fa, quasi non se ne vedevano. Oggi sono ovunque, e in certe squadre sembrano quasi parte della divisa.
 - [L'Europa non funziona, spiegata semplice.](https://domenicofraccalvieri.it/articoli/l-europa-non-funziona-spiegata-semplice/): All'agricoltore europeo vietiamo i fitofarmaci più pericolosi.
 - [173,5 miliardi di euro.](https://domenicofraccalvieri.it/articoli/173-5-miliardi-di-euro/): È il valore stimato del capitale umano dei giovani italiani emigrati all'estero tra il 2011 e il 2025, al netto degli ingressi. Risorse investite da famiglie e Stato per crescerli e…
-- [Altamura in cifre: redditi bassi, vivibilità alta, cultura viva](https://domenicofraccalvieri.it/articoli/altamura-in-cifre-redditi-bassi-vivibilita-alta-cultura-viva/): Negli ultimi giorni Altamura mi ha dato tre spunti che, messi insieme, raccontano bene la città.
